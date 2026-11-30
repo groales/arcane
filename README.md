@@ -62,7 +62,7 @@ services:
       - ${PROJECTS_DIRECTORY}:${PROJECTS_DIRECTORY} # Ruta del host donde están los proyectos
     environment:
       - APP_URL=${APP_URL}
-      - PROJECTS_DIRECTORY=${PROJECTS_DIRECTORY}
+      - PROJECTS_DIRECTORY=${APP_URL:-http://localhost:3552}
       - PUID=${PUID:-1000}
       - PGID=${PGID:-1000}
       - ENCRYPTION_KEY=${ENCRYPTION_KEY}
